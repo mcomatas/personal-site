@@ -13,13 +13,14 @@ export default function Home() {
 
       <section className="space-y-4 leading-relaxed">
         <p>
-          I&apos;m a verification engineer at Nokia Bell Labs, where I help build fiber optic
-          systems and write the web tools and test automation around them.
+          I'm a software engineer at Nokia. I test fiber optic systems and help build tools and automation that make testing easier and faster.
         </p>
         <p>
-          I studied Computer Science and Psychology, with a minor in Math, at Rutgers. Away from the
-          keyboard I speedrun Super Mario 64, play competitive Super Smash Bros. Melee, lift weights,
-          and make videos.
+          I studied Computer Science and Psychology, with a minor in Math, at Rutgers. Now I'm getting my masters in Computer Science at Stevens.
+          Away from work I have many interests such as movies, gaming, and running.
+        </p>
+        <p>
+          I'm currently working on Nexus, a social website inspired by Letterboxd.
         </p>
       </section>
 
