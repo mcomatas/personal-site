@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen font-sans antialiased">
-        <div className="mx-auto max-w-3xl px-6 md:grid md:grid-cols-[10rem_1fr] md:gap-12">
+        <div className="mx-auto max-w-4xl px-6 md:grid md:grid-cols-[12rem_1fr] md:gap-16">
           <Sidebar />
           <div className="flex min-h-screen min-w-0 flex-col">
             <main className="flex-1 pb-16 md:pt-12">{children}</main>

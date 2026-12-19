@@ -17,13 +17,13 @@ export function Sidebar() {
 
   return (
     <aside className="py-8 text-sm md:sticky md:top-0 md:h-screen md:py-12">
-      <Link href="/" className="flex items-center gap-2.5 text-fg hover:text-accent">
+      <Link href="/" className="flex items-center gap-3.5 text-fg hover:text-accent">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/notion-face.png" alt="" width={28} height={28} className="rounded-full" />
+        <img src="/notion-face.png" alt="" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full bg-white p-1.5" />
         <span className="font-medium">{site.name}</span>
       </Link>
 
-      <nav className="mt-6 flex gap-5 md:mt-10 md:flex-col md:gap-2">
+      <nav className="mt-7 flex gap-5 md:mt-12 md:flex-col md:gap-2">
         {nav.map((n) => (
           <Link
             key={n.href}

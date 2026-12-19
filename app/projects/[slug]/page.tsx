@@ -51,7 +51,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
         ))}
       </dl>
 
-      <div className="prose prose-sm sm:prose-base mt-8 max-w-none">
+      <div className="prose prose-sm sm:prose-base mt-10 max-w-none pb-16">
         <Markdown
           remarkPlugins={[remarkGfm]}
           components={{
