@@ -1,0 +1,11 @@
+# Redirect-only Netlify site: michaelcomatas.io -> michael.cafe
+# The real site is served by GitHub Pages (see .github/workflows/deploy.yml).
+[build]
+  command = "mkdir -p out && echo redirect-only > out/index.html"
+  publish = "out"
+
+[[redirects]]
+  from = "/*"
+  to = "https://michael.cafe/:splat"
+  status = 301
+  force = true
