@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 140" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#333"/></marker>
+    <style>.b{fill:#f7f9fc;stroke:#2c5282;stroke-width:1.5;rx:6}.t{fill:#1a365d;font-size:14px;font-weight:700}.s{fill:#2d3748}</style>
+  </defs>
+  <text x="315" y="24" text-anchor="middle" class="t">MOAEXFO — target (consolidated workers)</text>
+  <rect class="b" x="20" y="52" width="100" height="64"/><text x="70" y="89" text-anchor="middle" class="s">Browser</text>
+  <rect class="b" x="152" y="52" width="130" height="64"/><text x="217" y="82" text-anchor="middle" class="s">Web API +</text><text x="217" y="100" text-anchor="middle" class="s">sessions</text>
+  <rect class="b" x="314" y="52" width="150" height="64"/><text x="389" y="76" text-anchor="middle" class="s">BoxGateway workers</text><text x="389" y="98" text-anchor="middle" class="s" font-size="11">(one per box)</text>
+  <rect class="b" x="496" y="52" width="114" height="64"/><text x="553" y="89" text-anchor="middle" class="s">Instruments</text>
+  <path d="M120 84 H150" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M282 84 H312" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M464 84 H494" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

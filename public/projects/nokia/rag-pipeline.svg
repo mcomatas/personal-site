@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#333"/></marker>
+    <style>.b{fill:#f7f9fc;stroke:#2c5282;stroke-width:1.5;rx:5}.db{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.5}.t{fill:#1a365d;font-size:14px;font-weight:700}.s{fill:#2d3748}.r{fill:#718096;font-size:10px;font-weight:600;letter-spacing:.08em}</style>
+  </defs>
+  <text x="390" y="24" text-anchor="middle" class="t">SilverArrow — local RAG pipeline</text>
+
+  <text x="16" y="50" class="r">INGEST</text>
+  <rect class="b" x="16" y="58" width="70" height="36"/><text x="51" y="80" text-anchor="middle" class="s">PDF</text>
+  <rect class="b" x="110" y="58" width="80" height="36"/><text x="150" y="80" text-anchor="middle" class="s">Chunker</text>
+  <rect class="b" x="214" y="58" width="80" height="36"/><text x="254" y="80" text-anchor="middle" class="s">Embed</text>
+  <ellipse class="db" cx="374" cy="76" rx="54" ry="28"/><text x="374" y="80" text-anchor="middle" class="s">Vector DB</text>
+  <path d="M86 76 H108" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M190 76 H212" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M294 76 H318" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <text x="16" y="128" class="r">QUERY</text>
+  <rect class="b" x="16" y="136" width="84" height="36"/><text x="58" y="158" text-anchor="middle" class="s">Query</text>
+  <rect class="b" x="124" y="136" width="100" height="36"/><text x="174" y="158" text-anchor="middle" class="s">Query embed</text>
+  <path d="M100 154 H122" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M224 154 H374 V106" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect class="b" x="466" y="58" width="80" height="36"/><text x="506" y="80" text-anchor="middle" class="s">Top-k</text>
+  <rect class="b" x="570" y="58" width="70" height="36"/><text x="605" y="80" text-anchor="middle" class="s">LLM</text>
+  <rect class="b" x="664" y="58" width="90" height="36"/><text x="709" y="80" text-anchor="middle" class="s">Chat / JSON</text>
+  <path d="M428 76 H464" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M546 76 H568" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M640 76 H662" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <text x="390" y="202" text-anchor="middle" class="s" fill="#718096" font-size="11">All inference and storage on local Apple Silicon hardware</text>
+</svg>

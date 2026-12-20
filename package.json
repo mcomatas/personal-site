@@ -1,39 +1,30 @@
 {
-  "name": "homepage-v2",
-  "version": "1.0.0",
-  "description": "A new attempt at a homepage",
-  "main": "index.js",
+  "name": "personal-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Personal site — michael.cafe",
   "scripts": {
-    "dev": "next dev -H 0.0.0.0",
+    "dev": "next dev",
     "build": "next build",
-    "prettier": "prettier -write .",
-    "lint": "next lint"
+    "start": "npx serve out"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/mcomatas/homepage-v2.git"
-  },
-  "keywords": [],
-  "author": "Michael Comatas",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/mcomatas/homepage-v2/issues"
-  },
-  "homepage": "https://github.com/mcomatas/homepage-v2#readme",
   "dependencies": {
-    "@chakra-ui/icons": "^2.0.17",
-    "@chakra-ui/react": "^2.5.0",
-    "@emotion/react": "^11.10.5",
-    "@emotion/styled": "^11.10.5",
-    "framer-motion": "^9.0.2",
-    "next": "^13.1.6",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-icons": "^4.7.1"
+    "gray-matter": "^4.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
-    "eslint": "^8.34.0",
-    "eslint-config-next": "^13.1.6",
-    "prettier": "^2.8.4"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   }
 }

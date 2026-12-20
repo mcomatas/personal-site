@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-bg: #17171c;
+  --color-fg: #d6d6dc;
+  --color-head: #f0f0f5;
+  --color-dim: #92929d;
+  --color-line: #2b2b34;
+  --color-accent: #a78bfa;
+}
+
+html {
+  font-size: 105%;
+  color-scheme: dark;
+  background: var(--color-bg);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+
+/* Markdown content */
+.prose {
+  --tw-prose-body: var(--color-fg);
+  --tw-prose-headings: var(--color-head);
+  --tw-prose-lead: var(--color-dim);
+  --tw-prose-links: var(--color-accent);
+  --tw-prose-bold: var(--color-head);
+  --tw-prose-counters: var(--color-dim);
+  --tw-prose-bullets: var(--color-dim);
+  --tw-prose-hr: var(--color-line);
+  --tw-prose-quotes: var(--color-dim);
+  --tw-prose-quote-borders: var(--color-line);
+  --tw-prose-captions: var(--color-dim);
+  --tw-prose-code: var(--color-head);
+  --tw-prose-pre-code: var(--color-fg);
+  --tw-prose-pre-bg: #1e1e25;
+  --tw-prose-th-borders: var(--color-line);
+  --tw-prose-td-borders: var(--color-line);
+}
+.prose a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose code::before, .prose code::after { content: none; }
+.prose img { border-radius: 0.375rem; }
+.prose .diagram { background: #f7f9fc; padding: 1.5rem; border-radius: 0.5rem; margin-top: 2rem; margin-bottom: 2rem; width: 100%; box-sizing: border-box; }
+.prose h2 { margin-top: 2.75em; }
+.prose p, .prose li { line-height: 1.75; }
+.prose blockquote { font-style: normal; font-size: 0.875em; }
+.prose blockquote p::before, .prose blockquote p::after { content: none; }
