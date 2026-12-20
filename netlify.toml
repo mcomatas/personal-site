@@ -4,6 +4,10 @@
   command = "mkdir -p out && echo redirect-only > out/index.html"
   publish = "out"
 
+  # Skip Netlify's auto-detected Next.js runtime; this site only serves redirects.
+  [build.environment]
+    NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
 [[redirects]]
   from = "/*"
   to = "https://michael.cafe/:splat"
