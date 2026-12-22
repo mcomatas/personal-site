@@ -16,7 +16,7 @@ export default function Home() {
           I'm a software engineer at Nokia. I test fiber optic systems and help build tools and automation that make testing easier and faster.
         </p>
         <p>
-          I studied Computer Science and Psychology, with a minor in Math, at Rutgers. Now I'm getting my masters in Computer Science at Stevens.
+          I studied Computer Science and Psychology, with a minor in Math, at Rutgers. Now I'm pursuing my master's degree in Computer Science at Stevens.
           Away from work I have many interests such as movies, gaming, and running.
         </p>
         <p>
